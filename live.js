@@ -133,6 +133,31 @@ function renderTracker(lang, status) {
 }
 
 function showFinal(status, lang) {
+  if (status.state === "done" && status.resultUrl) {
+    /* Clean done view (Mobarok's order, 2026-12-04): when a job is
+     * finished, the page shows ONLY the video — no step tracker, no
+     * working log, no summary or internal notes, no extra links. */
+    $("#tracker").hidden = true;
+    const logbox = $("#job-log").closest("details");
+    if (logbox) logbox.hidden = true;
+    $("#job-summary").hidden = true;
+    const box = $("#job-result");
+    box.innerHTML = "";
+    const v = document.createElement("video");
+    v.controls = true;
+    v.src = status.resultUrl;
+    v.style.width = "100%";
+    v.style.borderRadius = "12px";
+    box.appendChild(v);
+    const dl = document.createElement("a");
+    dl.className = "btn primary";
+    dl.href = status.resultUrl;
+    dl.setAttribute("download", "");
+    dl.textContent = lang === "bn" ? "⬇ Video টা নামাও · Download" : "⬇ Download the video";
+    box.appendChild(dl);
+    box.hidden = false;
+    return;
+  }
   if (status.summary) {
     const sm = $("#job-summary");
     sm.textContent = status.summary;
@@ -197,6 +222,9 @@ $("#generate").onclick = async () => {
   btn.textContent = "⏳ কাজ চলছে…";
   const box = $("#progress");
   box.hidden = false;
+  $("#tracker").hidden = false;
+  const logbox0 = $("#job-log").closest("details");
+  if (logbox0) logbox0.hidden = false;
   $("#job-summary").hidden = true;
   $("#job-result").hidden = true;
   box.scrollIntoView({ behavior: "smooth" });
