@@ -1,0 +1,36 @@
+{
+ "id": "job-mx7zta5p-x2v5sf",
+ "state": "stopped_at_video",
+ "title": "Iron and Altitude",
+ "steps": [
+  {
+   "key": "story",
+   "label": "Writing the story",
+   "status": "done",
+   "detail": "Iron and Altitude — 5 beats, 181 words."
+  },
+  {
+   "key": "scenes",
+   "label": "Planning the scenes",
+   "status": "done",
+   "detail": "Scene plan written: 5 beats, 0 known library gap(s) noted in the validation report."
+  },
+  {
+   "key": "voice",
+   "label": "Making the voice",
+   "status": "done",
+   "detail": "2 block(s), 80.74 s of narration, voice Orus."
+  },
+  {
+   "key": "video",
+   "label": "Making the video",
+   "status": "blocked",
+   "detail": "This step stopped here, and the reason is simple: the video drawer inside the tool still only knows the Noah sample story, so it cannot draw a brand new story yet. Nothing is lost — the story, the scene plan and the voice are all saved in this project. When the general video maker lands, this same project will finish from exactly here."
+  }
+ ],
+ "summary": "The story, the scene plan and the voice are ready. The video step is waiting for the general video maker — see the last step for the plain reason.",
+ "resultUrl": null,
+ "voiceUrl": null,
+ "note": "",
+ "updated": "2026-12-03T20:15:37+0000"
+}
