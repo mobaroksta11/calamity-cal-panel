@@ -18,7 +18,7 @@
 const CONFIG = {
   ntfyBase: "https://ntfy.envs.net",
   ntfyTopic: "calpanel-jobs-7f3k9d2x8q",
-  repo: "",               // e.g. "mobarokhossain/calamity-cal-panel" — set at upload time
+  repo: "mobaroksta11/calamity-cal-panel",               // e.g. "mobarokhossain/calamity-cal-panel" — set at upload time
   driveStatusFileId: "",  // dormant until the Drive share is approved
   pollMs: 4000,
   pollTimeoutMs: 30 * 60 * 1000,
