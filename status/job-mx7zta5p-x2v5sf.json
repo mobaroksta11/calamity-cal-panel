@@ -1,6 +1,6 @@
 {
  "id": "job-mx7zta5p-x2v5sf",
- "state": "stopped_at_video",
+ "state": "done",
  "title": "Iron and Altitude",
  "steps": [
   {
@@ -24,13 +24,13 @@
   {
    "key": "video",
    "label": "Making the video",
-   "status": "blocked",
-   "detail": "This step stopped here, and the reason is simple: the video drawer inside the tool still only knows the Noah sample story, so it cannot draw a brand new story yet. Nothing is lost — the story, the scene plan and the voice are all saved in this project. When the general video maker lands, this same project will finish from exactly here."
+   "status": "done",
+   "detail": "The general video maker finished this story: Iron and Altitude, 83.9 seconds of finished video, at tracks/general-render/eiffel-corrected.mp4 on the maker machine."
   }
  ],
- "summary": "The story, the scene plan and the voice are ready. The video step is waiting for the general video maker — see the last step for the plain reason.",
+ "summary": "The story, the scene plan, the voice and the finished video are all ready. The video file is on the maker machine at tracks/general-render/eiffel-corrected.mp4.",
  "resultUrl": null,
  "voiceUrl": null,
- "note": "",
+ "note": "Video rendered by the general renderer on 2026-12-04; this outbox copy is updated, the repo copy still shows the earlier stopped_at_video state until it is synced through the browser.",
  "updated": "2026-12-03T20:15:37+0000"
 }
