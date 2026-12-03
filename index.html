@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calamity Cal — Video Maker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow glow-a"></div>
+<div class="glow glow-b"></div>
+
+<header>
+  <h1>Calamity Cal</h1>
+  <p class="sub">শুধু idea টা লেখো। গল্প, গলা আর দৃশ্য — বাকি সব tool নিজেই বানিয়ে দেবে।<br>
+  <span class="sub-en">Just type an idea. The tool writes the story and makes the video.</span></p>
+</header>
+
+<main>
+  <!-- ============ PROMPT FIRST ============ -->
+  <section class="card hero">
+    <label class="big-label" for="prompt">তোমার video র idea টা লেখো
+      <span class="label-en">Type your video idea</span>
+    </label>
+    <textarea id="prompt" rows="3" placeholder="যেমন: Calamity Cal Eiffel Tower এর চূড়ায় পতাকা লাগাতে গিয়ে কী অঘটন ঘটাল…"></textarea>
+
+    <div class="chips" id="chips">
+      <button class="chip" data-lang="en" data-text="Calamity Cal climbs the Eiffel Tower on its opening day to help raise the flag, and one small mistake follows him all the way to the top">🗼 Eiffel Tower এর চূড়ায় Cal</button>
+      <button class="chip" data-lang="en" data-text="The day Calamity Cal worked as the cleaner in Fleming's laboratory and his tidying almost threw away the mould that became penicillin">🧫 Penicillin আবিষ্কারের অঘটন</button>
+      <button class="chip" data-lang="bn" data-text="অঘটন আলী আর নাসিরুদ্দিনের কড়াইয়ের বাচ্চা — ছোট কড়াইটা উঠানে এলো কীভাবে">🍲 নাসিরুদ্দিনের কড়াইয়ের বাচ্চা</button>
+      <button class="chip" data-lang="bn" data-text="অঘটন আলী গোপাল ভাঁড়ের দরবারে একদিনের জন্য চাকর হয়ে কী কাণ্ড ঘটাল">👑 গোপাল ভাঁড়ের দরবারে আলী</button>
+    </div>
+
+    <div class="choices">
+      <div class="choice">
+        <div class="choice-name">ভাষা · Language</div>
+        <div class="seg" id="seg-lang">
+          <button class="seg-btn active" data-value="en">English</button>
+          <button class="seg-btn" data-value="bn">বাংলা</button>
+        </div>
+      </div>
+      <div class="choice">
+        <div class="choice-name">দৈর্ঘ্য · Length</div>
+        <div class="seg" id="seg-length">
+          <button class="seg-btn active" data-value="short">ছোট নমুনা<span class="seg-sub">প্রায় ১ মিনিট</span></button>
+          <button class="seg-btn" data-value="full">পুরো পর্ব<span class="seg-sub">১২–১৫ মিনিট</span></button>
+        </div>
+      </div>
+    </div>
+
+    <button id="generate" class="btn-generate">🎬 Video বানাও</button>
+    <p class="hint">একটা button ই যথেষ্ট। বাকি সব ধাপ নিজে নিজে হবে।</p>
+
+    <div id="progress" hidden>
+      <div id="tracker"></div>
+      <p id="job-summary" class="summary" hidden></p>
+      <div id="job-result" hidden></div>
+      <details class="logbox">
+        <summary>ভেতরের log দেখো · See the working log</summary>
+        <pre id="job-log"></pre>
+      </details>
+    </div>
+  </section>
+
+  <footer class="madeby">
+    <div class="madeby-line"></div>
+    <div class="madeby-cap">Made by</div>
+    <div class="madeby-name">MOBAROK HOSSAIN</div>
+  </footer>
+</main>
+
+<script src="live.js"></script>
+</body>
+</html>
