@@ -1,36 +1,36 @@
 {
  "id": "job-mx886741-oi0m86",
- "state": "running",
- "title": "গোপাল ভাঁড় ও অঘটনের ঘোড়া",
+ "state": "done",
+ "title": "গোপাল ভাঁড় ও অঘটনের ঘোড়া",
  "steps": [
   {
    "key": "story",
    "label": "গল্প লেখা হচ্ছে",
    "status": "done",
-   "detail": "গোপাল ভাঁড় ও অঘটনের ঘোড়া — 5 beats, 169 words."
+   "detail": "Story already written."
   },
   {
    "key": "scenes",
    "label": "দৃশ্য সাজানো হচ্ছে",
    "status": "done",
-   "detail": "Scene plan written: 5 beats, 0 known library gap(s) noted in the validation report."
+   "detail": "Scene plan already written."
   },
   {
    "key": "voice",
    "label": "গলা তৈরি হচ্ছে",
    "status": "done",
-   "detail": "2 block(s), 76.82 s of narration, voice Puck."
+   "detail": "Narration already recorded."
   },
   {
    "key": "video",
    "label": "video বানানো হচ্ছে",
-   "status": "running",
-   "detail": ""
+   "status": "done",
+   "detail": "Video ready — 80 s, Bangla Puck voice."
   }
  ],
- "summary": "",
- "resultUrl": null,
+ "summary": "তোমার video তৈরি।",
+ "resultUrl": "https://raw.githubusercontent.com/mobaroksta11/calamity-cal-panel/main/videos/job-mx886741-oi0m86.mp4",
  "voiceUrl": null,
  "note": "",
- "updated": "2026-12-04T06:09:09+0600"
+ "updated": "2026-12-04T00:34:14+0000"
 }
