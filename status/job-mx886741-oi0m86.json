@@ -18,13 +18,13 @@
   {
    "key": "voice",
    "label": "গলা তৈরি হচ্ছে",
-   "status": "running",
-   "detail": ""
+   "status": "done",
+   "detail": "2 block(s), 76.82 s of narration, voice Puck."
   },
   {
    "key": "video",
    "label": "video বানানো হচ্ছে",
-   "status": "waiting",
+   "status": "running",
    "detail": ""
   }
  ],
@@ -32,5 +32,5 @@
  "resultUrl": null,
  "voiceUrl": null,
  "note": "",
- "updated": "2026-12-04T06:08:13+0600"
+ "updated": "2026-12-04T06:09:09+0600"
 }
