@@ -1,13 +1,13 @@
 {
  "id": "job-mx86o08e-0zrs4i",
- "state": "failed",
- "title": ".** It hints at a mysterious unseen participant behind the famous historic protest.\n\n## Narration\n\n<!-- BEAT B1 -->\nIn seventeen seventy-three, three hundred chests of British tea went straight into Boston Harbor, sparking a revolution. But history books left out one tiny floating detail.\n\n<!-- BEAT B2 -->\nHe was never in the story. Until now. Meet Cal, the cowboy who keeps missing his train.\n\n<!-- BEAT B3 -->\nSo let us rewind. Cal tries to help the patriots carry heavy wooden crates down the foggy pier.\n\n<!-- BEAT B4 -->\nHis heavy leather boot catches on a loose rope. He trips hard, launching the entire cargo deck-high into the midnight sky.\n\n<!-- BEAT B5 -->\nThe chests spin gracefully over the harbor winds and plunge down with a giant splash, right as the historic tea party unfolds just as it always did.\n\n<!-- BEAT B6 -->\nLook closely at the famous painting titled The Destruction of Tea. In the dark corner behind the crates, a tiny cowboy hat bobs in the cold water. Next time: the Wright brothers take flight, and Cal. He was never in the story. Until now.\n\n<!-- END OF NARRATION -->\n\n## Beat table\n\n| Beat | Time | On screen | SFX / music cue | On screen label |\n|---|---|---|---|---|\n| B1 | 0:00-0:10 | Stick-figure colonists dump tea chests into blue harbor water under a pale moon. | Faint flute tune, splash sound | None |\n| B2 | 0:10-0:15 | A tiny stick figure in a feather hat and boots waves nervously at the screen. | Western whistle | None |\n| B3 | 0:15-0:25 | Cal heaves a large wooden crate marked TEA while marching down a wooden dock. | Creaking wood |",
+ "state": "done",
+ "title": "Who Stirred the Tea?",
  "steps": [
   {
    "key": "story",
    "label": "Writing the story",
    "status": "done",
-   "detail": ".** It hints at a mysterious unseen participant behind the famous historic protest.\n\n## Narration\n\n<!-- BEAT B1 -->\nIn seventeen seventy-three, three hundred chests of British tea went straight into Boston Harbor, sparking a revolution. But history books left out one tiny floating detail.\n\n<!-- BEAT B2 -->\nHe was never in the story. Until now. Meet Cal, the cowboy who keeps missing his train.\n\n<!-- BEAT B3 -->\nSo let us rewind. Cal tries to help the patriots carry heavy wooden crates down the foggy pier.\n\n<!-- BEAT B4 -->\nHis heavy leather boot catches on a loose rope. He trips hard, launching the entire cargo deck-high into the midnight sky.\n\n<!-- BEAT B5 -->\nThe chests spin gracefully over the harbor winds and plunge down with a giant splash, right as the historic tea party unfolds just as it always did.\n\n<!-- BEAT B6 -->\nLook closely at the famous painting titled The Destruction of Tea. In the dark corner behind the crates, a tiny cowboy hat bobs in the cold water. Next time: the Wright brothers take flight, and Cal. He was never in the story. Until now.\n\n<!-- END OF NARRATION -->\n\n## Beat table\n\n| Beat | Time | On screen | SFX / music cue | On screen label |\n|---|---|---|---|---|\n| B1 | 0:00-0:10 | Stick-figure colonists dump tea chests into blue harbor water under a pale moon. | Faint flute tune, splash sound | None |\n| B2 | 0:10-0:15 | A tiny stick figure in a feather hat and boots waves nervously at the screen. | Western whistle | None |\n| B3 | 0:15-0:25 | Cal heaves a large wooden crate marked TEA while marching down a wooden dock. | Creaking wood | — 6 beats, 153 words."
+   "detail": "Who Stirred the Tea? — 6 beats, 153 words."
   },
   {
    "key": "scenes",
@@ -24,13 +24,13 @@
   {
    "key": "video",
    "label": "Making the video",
-   "status": "failed",
-   "detail": "renderer failed: ABORT: 1 missing assets (see /home/hatch/workspace/stick-animation-tool/tracks/live-deploy/jobs/job-mx86o08e-0zrs4i/video.missing-assets.json)\n  MISSING expression: nervous at beats[B2].characters[cal] (not in the libraries (pipeline/validate_choreo.py))\n"
+   "status": "done",
+   "detail": "Video ready: 65.64s, 37.9 MB, QA frozen 1.92%, longest frozen stretch 0.5s, avg motion 0.02712."
   }
  ],
- "summary": "renderer failed: ABORT: 1 missing assets (see /home/hatch/workspace/stick-animation-tool/tracks/live-deploy/jobs/job-mx86o08e-0zrs4i/video.missing-assets.json)\n  MISSING expression: nervous at beats[B2].characters[cal] (not in the libraries (pipeline/validate_choreo.py))\n",
- "resultUrl": null,
+ "summary": "Your video is ready.",
+ "resultUrl": "https://muse.ai/files/1327701853765196/1628139851887284/kenqgar4g77w8700ri94xus0/video.mp4",
  "voiceUrl": null,
  "note": "",
- "updated": "2026-12-04T05:29:56+0600"
+ "updated": "2026-12-04T00:01:24+0000"
 }
