@@ -1,0 +1,36 @@
+{
+ "id": "job-mx886741-oi0m86",
+ "state": "running",
+ "title": null,
+ "steps": [
+  {
+   "key": "story",
+   "label": "গল্প লেখা হচ্ছে",
+   "status": "running",
+   "detail": ""
+  },
+  {
+   "key": "scenes",
+   "label": "দৃশ্য সাজানো হচ্ছে",
+   "status": "waiting",
+   "detail": ""
+  },
+  {
+   "key": "voice",
+   "label": "গলা তৈরি হচ্ছে",
+   "status": "waiting",
+   "detail": ""
+  },
+  {
+   "key": "video",
+   "label": "video বানানো হচ্ছে",
+   "status": "waiting",
+   "detail": ""
+  }
+ ],
+ "summary": "",
+ "resultUrl": null,
+ "voiceUrl": null,
+ "note": "",
+ "updated": "2026-12-04T06:08:03+0600"
+}
