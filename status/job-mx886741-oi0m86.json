@@ -1,24 +1,24 @@
 {
  "id": "job-mx886741-oi0m86",
  "state": "running",
- "title": null,
+ "title": "গোপাল ভাঁড় ও অঘটনের ঘোড়া",
  "steps": [
   {
    "key": "story",
    "label": "গল্প লেখা হচ্ছে",
-   "status": "running",
-   "detail": ""
+   "status": "done",
+   "detail": "গোপাল ভাঁড় ও অঘটনের ঘোড়া — 5 beats, 169 words."
   },
   {
    "key": "scenes",
    "label": "দৃশ্য সাজানো হচ্ছে",
-   "status": "waiting",
-   "detail": ""
+   "status": "done",
+   "detail": "Scene plan written: 5 beats, 0 known library gap(s) noted in the validation report."
   },
   {
    "key": "voice",
    "label": "গলা তৈরি হচ্ছে",
-   "status": "waiting",
+   "status": "running",
    "detail": ""
   },
   {
@@ -32,5 +32,5 @@
  "resultUrl": null,
  "voiceUrl": null,
  "note": "",
- "updated": "2026-12-04T06:08:03+0600"
+ "updated": "2026-12-04T06:08:13+0600"
 }
